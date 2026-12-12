@@ -1,4 +1,4 @@
 {
-  "daten": "{\"version\":\"1.19.0\",\"zip\":\"https://raw.githubusercontent.com/werkstattharaldheitzmann/werkstatt-updates/handy/android/inhalt/inhalt-1.19.0.zip\",\"sha256\":\"eb6a72f2fa8bd1d284de510742c1c8a2c2d38ddde476c3e6325d09c1e62be418\",\"minApk\":6,\"apk\":\"https://raw.githubusercontent.com/werkstattharaldheitzmann/werkstatt-updates/handy/android/apk/Werkstatt-Handy-1.5.0.apk\",\"apkVersion\":\"1.5.0\",\"datum\":\"2026-12-12T13:03:20.944Z\"}",
-  "sig": "52zzMJewfjJxKe0joxokncl7VMfWbxrkkLgHH5uaH1wNjVhfbIt22URlWn5E441Zz/b/WEJTbOU7FLFgNzDwbQ=="
+  "daten": "{\"version\":\"1.19.1\",\"zip\":\"https://raw.githubusercontent.com/werkstattharaldheitzmann/werkstatt-updates/handy/android/inhalt/inhalt-1.19.1.zip\",\"sha256\":\"02cdceff98679a0dd7a0ab8d159ff19468ff158a23d8944cf8147fe314164085\",\"minApk\":6,\"apk\":\"https://raw.githubusercontent.com/werkstattharaldheitzmann/werkstatt-updates/handy/android/apk/Werkstatt-Handy-1.5.0.apk\",\"apkVersion\":\"1.5.0\",\"datum\":\"2026-12-12T13:12:09.242Z\"}",
+  "sig": "tkd5BTnPKRQL7aFor5w6SEd4dwRmbdiGaZDPBnY5r+A9I3mvT/Jg5pgYk72okVQGwOCbmUIC7Zxy2jp47iuF7g=="
 }
